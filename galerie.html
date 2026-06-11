@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Réalisations | Dynastie Entretien Pavé</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#99907c",
+                    "on-background": "#eae1d4",
+                    "outline-variant": "#4d4635",
+                    "on-primary-container": "#554300",
+                    "surface-container-lowest": "#110e07",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#b4c5ff",
+                    "on-surface-variant": "#d0c5af",
+                    "on-surface": "#eae1d4",
+                    "secondary": "#c8c6c5",
+                    "glass-fill": "rgba(255, 255, 255, 0.05)",
+                    "surface-variant": "#38342b",
+                    "on-tertiary-fixed-variant": "#27438a",
+                    "tertiary-container": "#97b0ff",
+                    "champagne-gold": "#D4AF37",
+                    "inverse-on-surface": "#343027",
+                    "surface-container": "#231f17",
+                    "surface-container-high": "#2d2a21",
+                    "primary-fixed-dim": "#e9c349",
+                    "surface-dim": "#16130b",
+                    "on-tertiary-fixed": "#00174b",
+                    "on-tertiary-container": "#254188",
+                    "on-secondary-container": "#bab8b7",
+                    "off-white": "#F5F5F7",
+                    "on-secondary": "#313030",
+                    "surface-bright": "#3d392f",
+                    "surface": "#16130b",
+                    "on-primary": "#3c2f00",
+                    "on-secondary-fixed-variant": "#474646",
+                    "inverse-surface": "#eae1d4",
+                    "on-error": "#690005",
+                    "on-primary-fixed": "#241a00",
+                    "on-tertiary": "#082b72",
+                    "primary": "#f2ca50",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-container-highest": "#38342b",
+                    "on-error-container": "#ffdad6",
+                    "primary-container": "#d4af37",
+                    "secondary-fixed": "#e5e2e1",
+                    "primary-fixed": "#ffe088",
+                    "glass-border": "rgba(212, 175, 55, 0.2)",
+                    "error": "#ffb4ab",
+                    "background": "#16130b",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "secondary-container": "#4a4949",
+                    "on-primary-fixed-variant": "#574500",
+                    "surface-tint": "#e9c349",
+                    "tertiary": "#bfcdff",
+                    "surface-container-low": "#1f1b13",
+                    "tertiary-fixed": "#dbe1ff",
+                    "inverse-primary": "#735c00",
+                    "obsidian": "#0A0A0A"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "safe-area": "24px",
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "gutter": "32px",
+                    "section-padding": "120px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Bodoni Moda"],
+                    "display-hero": ["Bodoni Moda"],
+                    "body-md": ["Montserrat"],
+                    "label-caps": ["Montserrat"],
+                    "headline-lg-mobile": ["Bodoni Moda"],
+                    "body-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-hero": ["84px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0.03em", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.2em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.8", "letterSpacing": "0.05em", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: #D4AF37;
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-8px);
+        }
+        .inner-glow {
+            box-shadow: inset 1px 1px 0px 0px rgba(212, 175, 55, 0.3);
+        }
+        .ghost-gold-button {
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            background: transparent;
+            transition: all 0.3s ease;
+        }
+        .ghost-gold-button:hover {
+            background: linear-gradient(135deg, #D4AF37 0%, #8A6D3B 100%);
+            color: #0A0A0A;
+        }
+        .text-gradient-gold {
+            background: linear-gradient(to bottom right, #D4AF37, #F2CA50);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .filter-btn.active {
+            color: #D4AF37;
+            border-bottom: 2px solid #D4AF37;
+        }
+        body {
+            background-color: #16130b;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface selection:bg-champagne-gold selection:text-obsidian">
+<!-- Header / TopAppBar -->
+<header class="bg-surface/90 dark:bg-obsidian/90 font-body-md text-body-md uppercase tracking-widest font-label-caps docked full-width top-0 sticky backdrop-blur-xl border-b border-glass-border shadow-sm z-50">
+<div class="flex justify-between items-center px-gutter w-full h-20 max-w-container-max mx-auto">
+<div class="font-headline-lg text-headline-lg text-on-surface dark:text-on-surface tracking-tighter">Dynastie</div>
+<nav class="hidden md:flex gap-10">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:bg-glass-fill transition-all duration-300 px-2 py-1" href="index.html">Accueil</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:bg-glass-fill transition-all duration-300 px-2 py-1" href="services.html">Services</a>
+<a class="text-primary border-b border-primary pb-1 font-bold" href="galerie.html">Réalisations</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:bg-glass-fill transition-all duration-300 px-2 py-1" href="expertise.html">Expertise</a>
+</nav>
+<a href="expertise.html" class="ghost-gold-button font-label-caps text-label-caps px-8 py-3 rounded-none">Estimation Gratuite</a>
+</div>
+</header>
+<main class="relative">
+<!-- Hero Section -->
+<section class="h-[60vh] flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 z-0">
+
+<div class="absolute inset-0 bg-gradient-to-b from-obsidian/40 via-transparent to-obsidian"></div>
+</div>
+<div class="relative z-10 text-center px-gutter reveal-on-scroll">
+<span class="font-label-caps text-label-caps text-champagne-gold tracking-[0.4em] mb-4 block">PORTFOLIO D'EXCEPTION</span>
+<h1 class="font-display-hero text-display-hero mb-6">Nos Réalisations</h1>
+<div class="w-24 h-px bg-champagne-gold mx-auto opacity-50"></div>
+</div>
+</section>
+<!-- Portfolio Gallery Section -->
+<section class="py-section-padding max-w-container-max mx-auto px-gutter">
+<!-- Filter Bar -->
+<div class="flex flex-wrap justify-center gap-8 mb-24 reveal-on-scroll">
+<button class="filter-btn active font-label-caps text-label-caps tracking-widest pb-2 uppercase transition-all" data-filter="all">Tous les Projets</button>
+<button class="filter-btn font-label-caps text-label-caps tracking-widest pb-2 uppercase text-on-surface-variant hover:text-primary transition-all" data-filter="scellage">Scellage</button>
+<button class="filter-btn font-label-caps text-label-caps tracking-widest pb-2 uppercase text-on-surface-variant hover:text-primary transition-all" data-filter="reparation">Réparation</button>
+<button class="filter-btn font-label-caps text-label-caps tracking-widest pb-2 uppercase text-on-surface-variant hover:text-primary transition-all" data-filter="nettoyage">Nettoyage</button>
+</div>
+<!-- Bento-Style Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter" id="portfolio-grid">
+<!-- Project 1 -->
+<div class="md:col-span-8 group relative overflow-hidden glass-card inner-glow reveal-on-scroll" data-category="scellage">
+<div class="aspect-[16/9] overflow-hidden">
+<img alt="Domaine Royal" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="assets/images/stitch-image-01.jpg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<span class="text-champagne-gold font-label-caps text-label-caps mb-2">SCELLAGE DE PRESTIGE</span>
+<h3 class="font-headline-lg text-on-surface mb-3">Le Domaine des Cèdres</h3>
+<p class="text-on-surface-variant font-body-md max-w-md">Une restauration complète des surfaces minérales pour une protection éternelle.</p>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="md:col-span-4 group relative overflow-hidden glass-card inner-glow reveal-on-scroll" data-category="reparation">
+<div class="aspect-square overflow-hidden">
+<img alt="Résidence Contemporaine" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="assets/images/stitch-image-05.jpg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<span class="text-champagne-gold font-label-caps text-label-caps mb-2">RÉPARATION EXPERTE</span>
+<h3 class="font-headline-lg text-on-surface mb-3">Villa Horizon</h3>
+<p class="text-on-surface-variant font-body-md">Réalignement millimétré du pavé uni pour une esthétique épurée.</p>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="md:col-span-4 group relative overflow-hidden glass-card inner-glow reveal-on-scroll" data-category="nettoyage">
+<div class="aspect-square overflow-hidden">
+<img alt="Entrée Monumentale" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="assets/images/stitch-image-13.jpg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<span class="text-champahu-gold font-label-caps text-label-caps mb-2">NETTOYAGE HAUTE PRESSION</span>
+<h3 class="font-headline-lg text-on-surface mb-3">L'Esplanade Royale</h3>
+<p class="text-on-surface-variant font-body-md">Retrait des impuretés et ravivage des pigments naturels de la pierre.</p>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="md:col-span-8 group relative overflow-hidden glass-card inner-glow reveal-on-scroll" data-category="scellage">
+<div class="aspect-[16/9] overflow-hidden">
+<img alt="Cour Intérieure" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="assets/images/stitch-image-06.jpg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<span class="text-champagne-gold font-label-caps text-label-caps mb-2">SCELLAGE PROTECTEUR</span>
+<h3 class="font-headline-lg text-on-surface mb-3">Manoir du Lac</h3>
+<p class="text-on-surface-variant font-body-md max-w-md">Un fini lustré "effet mouillé" qui sublime la profondeur des teintes.</p>
+</div>
+</div>
+<!-- Project 5 -->
+<div class="md:col-span-6 group relative overflow-hidden glass-card inner-glow reveal-on-scroll" data-category="reparation">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Allée de Prestige" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="assets/images/stitch-image-02.jpg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<span class="text-champagne-gold font-label-caps text-label-caps mb-2">RESTAURATION</span>
+<h3 class="font-headline-lg text-on-surface mb-3">L'Héritage</h3>
+<p class="text-on-surface-variant font-body-md">Sable polymère haute performance pour une stabilité structurelle accrue.</p>
+</div>
+</div>
+<!-- Project 6 -->
+<div class="md:col-span-6 group relative overflow-hidden glass-card inner-glow reveal-on-scroll" data-category="scellage">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Patio Luxueux" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="assets/images/stitch-image-03.jpg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<span class="text-champagne-gold font-label-caps text-label-caps mb-2">FINITION MATTE</span>
+<h3 class="font-headline-lg text-on-surface mb-3">Résidence Skyline</h3>
+<p class="text-on-surface-variant font-body-md">Une protection invisible préservant l'aspect naturel et brut de la maçonnerie.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-padding bg-surface-container-low/50 backdrop-blur-md relative overflow-hidden">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary-container/10 rounded-full blur-[120px]"></div>
+<div class="max-w-container-max mx-auto px-gutter text-center reveal-on-scroll">
+<h2 class="font-headline-lg text-headline-lg mb-8">Votre demeure mérite le sceau Dynastie</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">Confiez l'entretien de vos extérieurs à des artisans d'élite. Expertise certifiée pour les propriétés de prestige.</p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="ghost-gold-button font-label-caps text-label-caps px-12 py-5 uppercase tracking-widest transition-all">Consulter un expert</button>
+<button class="text-on-surface hover:text-primary transition-all font-label-caps text-label-caps px-12 py-5 uppercase tracking-widest underline underline-offset-8">Télécharger notre brochure</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-obsidian full-width py-section-padding border-t border-glass-border">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-gutter max-w-container-max mx-auto items-start">
+<div class="space-y-6">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Dynastie</div>
+<p class="text-on-surface-variant font-body-md max-w-xs">Le standard d'excellence pour l'entretien et la protection des surfaces minérales nobles.</p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h4 class="font-label-caps text-label-caps text-champagne-gold mb-6 uppercase tracking-widest">Navigation</h4>
+<ul class="space-y-4 text-on-surface-variant font-body-md">
+<li><a class="hover:text-primary transition-all" href="index.html">Accueil</a></li>
+<li><a class="hover:text-primary transition-all" href="services.html">Services</a></li>
+<li><a class="hover:text-primary transition-all" href="galerie.html">Réalisations</a></li>
+<li><a class="hover:text-primary transition-all" href="expertise.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-champagne-gold mb-6 uppercase tracking-widest">Services</h4>
+<ul class="space-y-4 text-on-surface-variant font-body-md">
+<li><a class="hover:text-primary transition-all" href="#">Scellage</a></li>
+<li><a class="hover:text-primary transition-all" href="#">Nettoyage</a></li>
+<li><a class="hover:text-primary transition-all" href="#">Réparation</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col items-end gap-6">
+<div class="flex gap-6">
+<a class="w-12 h-12 flex items-center justify-center rounded-full border border-glass-border hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-primary">share</span>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full border border-glass-border hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-primary">mail</span>
+</a>
+</div>
+<p class="text-on-surface-variant font-body-md text-right">© 2026 Entretien Pavé Dynastie. Tous droits réservés.</p>
+<div class="flex gap-4 text-xs font-label-caps uppercase tracking-tighter opacity-50">
+<a class="hover:text-primary" href="#">Politique de Confidentialité</a>
+<span>|</span>
+<a class="hover:text-primary" href="#">Conditions d'Utilisation</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Reveal on scroll logic
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+        // Portfolio Filtering
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('#portfolio-grid > div');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active state
+                filterButtons.forEach(b => {
+                    b.classList.remove('active', 'text-primary');
+                    b.classList.add('text-on-surface-variant');
+                });
+                btn.classList.add('active', 'text-primary');
+                btn.classList.remove('text-on-surface-variant');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'block';
+                        setTimeout(() => { card.style.opacity = '1'; card.style.transform = 'scale(1)'; }, 10);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'scale(0.95)';
+                        setTimeout(() => { card.style.display = 'none'; }, 300);
+                    }
+                });
+            });
+        });
+
+        // Hover Parallax Effect for Cards
+        projectCards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 20;
+                const rotateY = (centerX - x) / 20;
+
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-8px)`;
+            });
+
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)`;
+            });
+        });
+    </script>
+</body></html>

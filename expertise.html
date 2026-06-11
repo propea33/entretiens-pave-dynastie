@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Expertise | Dynastie - Maîtrise de la Pierre</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "outline": "#99907c",
+                "on-background": "#eae1d4",
+                "outline-variant": "#4d4635",
+                "on-primary-container": "#554300",
+                "surface-container-lowest": "#110e07",
+                "error-container": "#93000a",
+                "tertiary-fixed-dim": "#b4c5ff",
+                "on-surface-variant": "#d0c5af",
+                "on-surface": "#eae1d4",
+                "secondary": "#c8c6c5",
+                "glass-fill": "rgba(255, 255, 255, 0.05)",
+                "surface-variant": "#38342b",
+                "on-tertiary-fixed-variant": "#27438a",
+                "tertiary-container": "#97b0ff",
+                "champagne-gold": "#D4AF37",
+                "inverse-on-surface": "#343027",
+                "surface-container": "#231f17",
+                "surface-container-high": "#2d2a21",
+                "primary-fixed-dim": "#e9c349",
+                "surface-dim": "#16130b",
+                "on-tertiary-fixed": "#00174b",
+                "on-tertiary-container": "#254188",
+                "on-secondary-container": "#bab8b7",
+                "off-white": "#F5F5F7",
+                "on-secondary": "#313030",
+                "surface-bright": "#3d392f",
+                "surface": "#16130b",
+                "on-primary": "#3c2f00",
+                "on-secondary-fixed-variant": "#474646",
+                "inverse-surface": "#eae1d4",
+                "on-error": "#690005",
+                "on-primary-fixed": "#241a00",
+                "on-tertiary": "#082b72",
+                "primary": "#f2ca50",
+                "on-secondary-fixed": "#1c1b1b",
+                "surface-container-highest": "#38342b",
+                "on-error-container": "#ffdad6",
+                "primary-container": "#d4af37",
+                "secondary-fixed": "#e5e2e1",
+                "primary-fixed": "#ffe088",
+                "glass-border": "rgba(212, 175, 55, 0.2)",
+                "error": "#ffb4ab",
+                "background": "#16130b",
+                "secondary-fixed-dim": "#c8c6c5",
+                "secondary-container": "#4a4949",
+                "on-primary-fixed-variant": "#574500",
+                "surface-tint": "#e9c349",
+                "tertiary": "#bfcdff",
+                "surface-container-low": "#1f1b13",
+                "tertiary-fixed": "#dbe1ff",
+                "inverse-primary": "#735c00",
+                "obsidian": "#0A0A0A"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "safe-area": "24px",
+                "container-max": "1440px",
+                "unit": "8px",
+                "gutter": "32px",
+                "section-padding": "120px"
+            },
+            "fontFamily": {
+                "headline-lg": ["Bodoni Moda"],
+                "display-hero": ["Bodoni Moda"],
+                "body-md": ["Montserrat"],
+                "label-caps": ["Montserrat"],
+                "headline-lg-mobile": ["Bodoni Moda"],
+                "body-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "display-hero": ["84px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0.03em", "fontWeight": "400"}],
+                "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.2em", "fontWeight": "600"}],
+                "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "1.8", "letterSpacing": "0.05em", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            box-shadow: inset 1px 1px 0px rgba(212, 175, 55, 0.1);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+        }
+        .nav-item::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 1px;
+            background: #D4AF37;
+            transition: width .3s;
+        }
+        .nav-item:hover::after {
+            width: 100%;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-champagne-gold selection:text-obsidian overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="bg-surface/90 dark:bg-obsidian/90 font-body-md text-body-md uppercase tracking-widest font-label-caps docked full-width top-0 sticky backdrop-blur-xl border-b border-glass-border shadow-sm z-50">
+<div class="flex justify-between items-center px-gutter w-full h-20 max-w-container-max mx-auto">
+<div class="font-headline-lg text-headline-lg text-on-surface dark:text-on-surface tracking-tighter flex items-center gap-4">
+<span class="material-symbols-outlined text-champagne-gold" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<span>Dynastie</span>
+</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="index.html">Accueil</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="services.html">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="galerie.html">Réalisations</a>
+<a class="text-primary border-b border-primary pb-1" href="expertise.html">Expertise</a>
+</div>
+<a href="expertise.html" class="border border-champagne-gold px-8 py-3 font-label-caps text-champagne-gold hover:bg-champagne-gold hover:text-obsidian transition-all duration-300 active:scale-95">Estimation Gratuite</a>
+</div>
+</nav>
+<main>
+<!-- Hero Section: L'Art de la Permanence -->
+<section class="relative h-[921px] flex items-center justify-center overflow-hidden">
+
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-obsidian/40 to-obsidian"></div>
+<div class="relative z-10 text-center max-w-4xl px-gutter">
+<span class="font-label-caps text-champagne-gold tracking-[0.4em] mb-6 block" data-aos="fade-up">ÉTABLI EN 2011</span>
+<h1 class="font-display-hero text-display-hero mb-8 leading-none" data-aos="fade-up" data-aos-delay="100">L'Héritage du <br/><span class="italic text-champagne-gold">Savoir-Faire</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    Depuis plus de 15 ans, Dynastie fusionne les secrets de la maçonnerie traditionnelle avec les innovations de pointe pour pérenniser vos domaines.
+                </p>
+</div>
+</section>
+<!-- Section: Dualité (Tradition vs Technologie) -->
+<section class="py-section-padding px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="space-y-12">
+<h2 class="font-headline-lg text-headline-lg leading-tight">L'Équilibre Parfait entre <br/>Hier et Demain</h2>
+<div class="glass-card p-10 space-y-6">
+<div class="flex items-start gap-6">
+<div class="bg-champagne-gold/10 p-4 rounded-full">
+<span class="material-symbols-outlined text-champagne-gold text-3xl">architecture</span>
+</div>
+<div>
+<h3 class="font-label-caps text-lg mb-2 text-champagne-gold">Gestes Ancestraux</h3>
+<p class="text-on-surface-variant">L'œil pour la symétrie, la pose manuelle précise et la compréhension profonde de la structure de la pierre héritée des maîtres compagnons.</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-10 space-y-6">
+<div class="flex items-start gap-6">
+<div class="bg-champagne-gold/10 p-4 rounded-full">
+<span class="material-symbols-outlined text-champagne-gold text-3xl">precision_manufacturing</span>
+</div>
+<div>
+<h3 class="font-label-caps text-lg mb-2 text-champagne-gold">Technologies de Pointe</h3>
+<p class="text-on-surface-variant">Scanner laser pour la planéité parfaite, scellants nano-technologiques et polymères de nouvelle génération pour une durabilité extrême.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative h-[700px]">
+<div class="absolute inset-0 glass-card p-4">
+<img alt="Artisanat de pierre" class="w-full h-full object-cover grayscale opacity-80 hover:grayscale-0 transition-all duration-700" data-alt="A macro photograph of an expert mason's hands meticulously placing a premium natural stone into a bed of fine sand. The lighting is dramatic and warm, highlighting the textures of the granite and the dust in the air. The overall aesthetic is dark and sophisticated, focusing on the precision and artistry of the craft. High-end architectural minimalism style." src="assets/images/stitch-image-09.jpg"/>
+</div>
+<div class="absolute -bottom-10 -left-10 glass-card p-8 max-w-xs">
+<span class="text-6xl font-display-hero text-champagne-gold block mb-2">15</span>
+<span class="font-label-caps text-sm tracking-widest leading-relaxed">ANNÉES D'EXCELLENCE SANS CONCESSION</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Matériaux Nobles -->
+<section class="bg-surface-container py-section-padding relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
+
+</div>
+<div class="px-gutter max-w-container-max mx-auto text-center mb-24">
+<span class="font-label-caps text-champagne-gold mb-4 block">SÉLECTION RIGOUREUSE</span>
+<h2 class="font-headline-lg text-headline-lg">L'Intégrité des Matériaux</h2>
+</div>
+<div class="px-gutter max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glass-card p-12 text-center group hover:bg-champagne-gold/5 transition-all duration-500">
+<span class="material-symbols-outlined text-5xl text-champagne-gold mb-8 group-hover:scale-110 transition-transform">grain</span>
+<h4 class="font-label-caps text-lg mb-6">Sable Polymère Premium</h4>
+<p class="text-on-surface-variant leading-relaxed">Une liaison flexible et imperméable qui empêche la pousse des mauvaises herbes tout en résistant aux cycles gel-dégel les plus rudes.</p>
+</div>
+<div class="glass-card p-12 text-center group hover:bg-champagne-gold/5 transition-all duration-500">
+<span class="material-symbols-outlined text-5xl text-champagne-gold mb-8 group-hover:scale-110 transition-transform">shield_moon</span>
+<h4 class="font-label-caps text-lg mb-6">Scellants Haute Densité</h4>
+<p class="text-on-surface-variant leading-relaxed">Protection invisible contre les taches, le sel et les rayons UV, conservant l'éclat originel de la pierre pour des décennies.</p>
+</div>
+<div class="glass-card p-12 text-center group hover:bg-champagne-gold/5 transition-all duration-500">
+<span class="material-symbols-outlined text-5xl text-champagne-gold mb-8 group-hover:scale-110 transition-transform">diamond</span>
+<h4 class="font-label-caps text-lg mb-6">Maçonnerie de Classe A</h4>
+<p class="text-on-surface-variant leading-relaxed">Nous sélectionnons exclusivement des pierres provenant de carrières certifiées pour leur densité et leur faible taux d'absorption.</p>
+</div>
+</div>
+</section>
+<!-- Chronologie de l'Excellence -->
+<section class="py-section-padding px-gutter max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-center mb-24">Notre Odyssée</h2>
+<div class="relative">
+<div class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[1px] bg-glass-border hidden md:block"></div>
+<div class="space-y-32">
+<!-- 2011 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between">
+<div class="md:w-[45%] text-right order-2 md:order-1">
+<h3 class="font-display-hero text-4xl text-champagne-gold mb-4">2011</h3>
+<h4 class="font-label-caps mb-4">Fondation de l'Insigne</h4>
+<p class="text-on-surface-variant">Lancement de Dynastie avec une vision unique : traiter chaque entrée de garage comme une oeuvre d'art architecturale.</p>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-champagne-gold rounded-full z-10 hidden md:block border-4 border-background"></div>
+<div class="md:w-[45%] order-1 md:order-2 mb-8 md:mb-0">
+<div class="h-64 glass-card overflow-hidden">
+<img alt="Première réalisation" class="w-full h-full object-cover opacity-60" data-alt="A vintage-toned professional photograph of a classic cobblestone driveway being installed in front of a luxury estate. The lighting is soft morning sun, casting long shadows. The image captures the humble but ambitious beginnings of a prestigious masonry firm, emphasizing the focus on quality and heritage. Minimalist architectural style." src="assets/images/stitch-image-10.jpg"/>
+</div>
+</div>
+</div>
+<!-- 2018 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between">
+<div class="md:w-[45%] mb-8 md:mb-0">
+<div class="h-64 glass-card overflow-hidden">
+<img alt="Technologie Moderne" class="w-full h-full object-cover opacity-60" data-alt="A sleek, modern residential project featuring a geometric grey stone pool terrace under dramatic twilight lighting. The image showcases the evolution of masonry design, incorporating modern clean lines and integrated outdoor lighting. The atmosphere is quiet, luxurious, and perfectly executed. Sophisticated architectural photography." src="assets/images/stitch-image-11.jpg"/>
+</div>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-champagne-gold rounded-full z-10 hidden md:block border-4 border-background"></div>
+<div class="md:w-[45%]">
+<h3 class="font-display-hero text-4xl text-champagne-gold mb-4">2018</h3>
+<h4 class="font-label-caps mb-4">Innovation Matérielle</h4>
+<p class="text-on-surface-variant">Intégration de scellants moléculaires et de techniques de drainage éco-responsables, devenant la référence en durabilité urbaine.</p>
+</div>
+</div>
+<!-- 2026 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between">
+<div class="md:w-[45%] text-right order-2 md:order-1">
+<h3 class="font-display-hero text-4xl text-champagne-gold mb-4">2026</h3>
+<h4 class="font-label-caps mb-4">L'Apogée du Service</h4>
+<p class="text-on-surface-variant">Dynastie redéfinit le service client avec une conciergerie dédiée à l'entretien saisonnier de vos espaces extérieurs.</p>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-champagne-gold rounded-full z-10 hidden md:block border-4 border-background"></div>
+<div class="md:w-[45%] order-1 md:order-2 mb-8 md:mb-0">
+<div class="h-64 glass-card overflow-hidden">
+<img alt="Vision Future" class="w-full h-full object-cover opacity-60" data-alt="An expansive aerial view of a magnificent contemporary estate with complex, interlocking stone patterns in the courtyard. The evening lights are glowing softly, highlighting the impeccable maintenance and cleanliness of the stone surfaces. The scene is one of absolute luxury, peace, and permanent beauty. Professional high-end real estate photography." src="assets/images/stitch-image-12.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Témoignages Prestigieux -->
+<section class="py-section-padding bg-obsidian">
+<div class="px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<span class="font-label-caps text-champagne-gold mb-4 block">CONFIDENCE</span>
+<h2 class="font-headline-lg text-headline-lg mb-8 leading-tight">La Voix de <br/>Nos Ambassadeurs</h2>
+<p class="text-on-surface-variant text-body-lg mb-12">Le luxe réside dans la tranquillité d'esprit. Nos clients nous confient leur domaine car ils savent que l'excellence est notre seul standard.</p>
+<div class="flex gap-4">
+<button class="w-12 h-12 border border-glass-border flex items-center justify-center hover:bg-champagne-gold hover:text-obsidian transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 border border-glass-border flex items-center justify-center hover:bg-champagne-gold hover:text-obsidian transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="glass-card p-16 relative">
+<span class="material-symbols-outlined text-champagne-gold text-6xl absolute top-8 left-8 opacity-20">format_quote</span>
+<p class="text-body-lg italic mb-12 relative z-10">"Faire appel à Dynastie n'est pas simplement un contrat de rénovation, c'est un investissement dans la pérennité de notre patrimoine. L'attention aux détails, de la granulométrie du sable au fini du scellant, est tout simplement inégalée au Québec."</p>
+<div class="flex items-center gap-4">
+<div class="w-16 h-[1px] bg-champagne-gold"></div>
+<div>
+<h5 class="font-label-caps text-sm">M. CHARLES DE VAUDREUIL</h5>
+<p class="text-xs text-on-surface-variant tracking-widest mt-1">Propriétaire de Domaine, Mont-Royal</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-padding px-gutter">
+<div class="max-w-4xl mx-auto glass-card p-20 text-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+
+</div>
+<h2 class="font-headline-lg text-headline-lg mb-8 relative z-10">Prêt à Inscrire Votre <br/>Projet dans l'Histoire ?</h2>
+<p class="text-on-surface-variant mb-12 max-w-xl mx-auto relative z-10">Nos experts sont à votre disposition pour une consultation privée et une estimation détaillée de vos besoins en restauration de pierre.</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center relative z-10">
+<button class="bg-champagne-gold text-obsidian px-12 py-5 font-label-caps hover:bg-primary transition-all duration-300">
+                        Demander une Estimation
+                    </button>
+<button class="border border-champagne-gold text-champagne-gold px-12 py-5 font-label-caps hover:bg-champagne-gold/10 transition-all duration-300">
+                        Consulter nos Réalisations
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-obsidian full-width py-section-padding border-t border-glass-border">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-gutter max-w-container-max mx-auto">
+<div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-8">Dynastie</div>
+<p class="text-on-surface-variant font-body-md max-w-xs">L'excellence en entretien et restauration de pavés et pierres naturelles depuis 2011.</p>
+<div class="flex gap-6 mt-8">
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-caps text-champagne-gold mb-6">Expertise</h4>
+<a class="block text-on-surface-variant hover:text-primary transition-all" href="#">Sable Polymère</a>
+<a class="block text-on-surface-variant hover:text-primary transition-all" href="#">Scellement Premium</a>
+<a class="block text-on-surface-variant hover:text-primary transition-all" href="#">Réparation de Pavé</a>
+<a class="block text-on-surface-variant hover:text-primary transition-all" href="#">Maçonnerie Fine</a>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-caps text-champagne-gold mb-6">Informations</h4>
+<a class="block text-on-surface-variant hover:text-primary transition-all" href="#">Politique de Confidentialité</a>
+<a class="block text-on-surface-variant hover:text-primary transition-all" href="#">Conditions d'Utilisation</a>
+<p class="mt-12 text-on-surface-variant opacity-60">© 2026 Entretien Pavé Dynastie. <br/>Tous droits réservés.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Micro-interactions
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('[data-aos]').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>
